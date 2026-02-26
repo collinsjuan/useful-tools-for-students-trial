@@ -18,4 +18,3 @@ Each section is written by a different team member.
 ## GoogleWorkspace
 <!-- [CollinsJuan] will write this section -->
 
-"Set up project structure"
